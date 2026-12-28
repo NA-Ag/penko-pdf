@@ -6,7 +6,7 @@ import {defineConfig,type Plugin,type Rollup} from 'vite'
 
 const local=(name:string)=>path.resolve(import.meta.dirname,name)
 const read=(name:string)=>fs.readFileSync(local(name),'utf8')
-const policy="default-src 'none'; script-src 'wasm-unsafe-eval' 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:; worker-src blob:; font-src blob: data:; connect-src data:; object-src 'none'; form-action 'none'; base-uri 'none'"
+const policy="default-src 'none'; script-src 'wasm-unsafe-eval' 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:; worker-src 'self' blob:; font-src blob: data:; connect-src data:; object-src 'none'; form-action 'none'; base-uri 'none'"
 const libraries=['vendor/ocr/tesseract.min.js','vendor/dist/pdf-lib.min.js','vendor/jspdf/dist/jspdf.umd.min.js']
 
 /** Stops the build if a library file is not the one this change was written for. */

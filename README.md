@@ -8,7 +8,7 @@ Open it at [pdf.penkosoftware.org](https://pdf.penkosoftware.org/).
 
 - **Private by design**: no accounts, no tracking and no uploads.
 - **Saved as you work**: your document is still there after a refresh, with a list of files and a Trash.
-- **Works offline**: the whole app is one HTML file you can keep and open from disk.
+- **Works offline**: after your first visit, the website opens without internet. The whole app is also one HTML file you can keep and open from disk.
 - **Read**: scroll through all the pages, search the whole document, select text, zoom, page previews, bookmarks and a focus view.
 - **Mark up**: highlight selected text, draw, and add rectangles, text, stamps, pictures and drawn signatures. Drag any mark to move it.
 - **Number pages**: page numbers, headers, footers and watermarks on the pages you choose.
