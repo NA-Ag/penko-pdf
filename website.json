@@ -1,0 +1,14 @@
+{
+  "name": "Penko PDF",
+  "url": "https://pdf.penkosoftware.org/",
+  "code": "https://github.com/NA-Ag/penko-pdf",
+  "title": "Penko PDF: free private PDF editor, no uploads",
+  "description": "Read, mark up, merge, split and rearrange PDFs for free. Fill in forms, sign, and make scans searchable. Your files are never uploaded.",
+  "category": "BusinessApplication",
+  "intro": "A free PDF reader and editor that keeps your documents on your own device.",
+  "points": [
+    "Merge, split, rotate and rearrange pages",
+    "Highlight, draw, sign and fill in forms",
+    "Make scans searchable in English or Spanish"
+  ]
+}

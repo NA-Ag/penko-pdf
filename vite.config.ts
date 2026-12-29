@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import react from '@vitejs/plugin-react'
 import {defineConfig,type Plugin,type Rollup} from 'vite'
+import {website} from './website'
 
 const local=(name:string)=>path.resolve(import.meta.dirname,name)
 const read=(name:string)=>fs.readFileSync(local(name),'utf8')
@@ -66,7 +67,7 @@ function singleFile():Plugin{
    const css=files.filter((f):f is Rollup.OutputAsset=>f.type==='asset'&&f.fileName.endsWith('.css')).map(f=>f.source).join('')
    const source=page(code,css)
    for(const name of Object.keys(bundle))delete bundle[name]
-   for(const fileName of ['index.html','Penko-PDF.html'])this.emitFile({type:'asset',fileName,source})
+   for(const fileName of ['index.html','Penko-PDF.html'])this.emitFile({type:'asset',fileName,source:fileName==='index.html'?website(source):source})
    this.emitFile({type:'asset',fileName:'NOTICES.txt',source:notices()})
   }
  }
